@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">KathaReel</string>
+    <string name="studio_tagline">Image to Social Video • Hindi AI Voice Studio</string>
+    <string name="cd_notifications">Open real-time notifications</string>
+    <string name="cd_toggle_theme">Toggle studio light and dark theme</string>
+    <string name="cd_add_photos">Add photos from gallery</string>
+    <string name="cd_play_preview">Play or pause slideshow preview</string>
+    <string name="cd_drag_handle">Drag to reorder slide</string>
+    <string name="cd_move_slide_up">Move slide earlier</string>
+    <string name="cd_move_slide_down">Move slide later</string>
+    <string name="cd_remove_slide">Remove slide from storyboard</string>
+    <string name="cd_hero_banner">KathaReel studio hero artwork</string>
+</resources>

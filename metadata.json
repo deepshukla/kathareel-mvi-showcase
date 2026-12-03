@@ -1,0 +1,6 @@
+{
+  "name": "KathaReel",
+  "description": "Convert images into social media videos with custom transitions, background music, aspect ratio presets, and AI Hindi voiceover synthesis across regional dialects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
